@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doravante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script scr="doravante.js"></script>
+
+
+
+
+</head>
+
+<body onload="initInvestmentSystem()">
+    <nav class="navbar">
+        <div class="navbar-container">
+
+            <!-- LADO ESQUERDO: LOGO + NOME DA CIDADE -->
+            <div class="navbar-left">
+                <img src="IMG/logo01.png" alt="Logo" class="logo">
+                <span class="city-name">Doravante</span>
+            </div>
+
+            <!-- CENTRO: LINKS -->
+            <div class="navbar-items">
+                <a href="index.html" class="nav-link">Início</a>
+                <a href="Dashboard.html" class="nav-link">Dashboard (KPIs)</a>
+                <a href="estrutura.html" class="nav-link">Estrutura (Distritos)</a>
+                <a href="mapa.html" class="nav-link">Mapa</a> 
+                <a href="cripivant.html" class="nav-link">CRIPIVANT</a>
+            </div>
+
+        </div>
+    </nav>
+
+     <section id="investimentos" class="mb-16">
+        <h2 class="text-4xl font-extrabold text-center mb-10 shonen-glow-secondary border-b-2 border-gray-300 pb-2">
+            Setor 3: Banco CRIPIVANT e Investimentos
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Coluna 1: Dashboard Financeiro -->
+            <div class="md:col-span-1 bg-white p-6 rounded-xl shadow-2xl shonen-border-secondary border-4">
+                <h3 class="text-2xl font-black mb-4 shonen-glow-secondary">Seu Saldo CRIPIVANT</h3>
+
+                <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg border-2 border-gray-200 mb-6">
+                    <span class="text-xl font-medium text-gray-600">Saldo Atual:</span>
+                    <span id="currentBalance" class="text-3xl font-extrabold shonen-glow-primary">50,000
+                        CRV</span>
+                </div>
+
+                <h3 class="text-2xl font-black mb-4 shonen-glow-secondary">Ranking de Investimentos</h3>
+                <div id="investmentRanking" class="space-y-3">
+                    <!-- Ranking de investimentos será renderizado aqui -->
+                    <p class="text-sm text-gray-500 italic">Carregando ranking...</p>
+                </div>
+            </div>
+
+            <!-- Coluna 2 & 3: Projetos de Investimento -->
+            <div class="md:col-span-2 bg-gray-100 p-6 rounded-xl shadow-2xl border-2 shonen-border-primary">
+                <h3 class="text-2xl font-black mb-4 shonen-glow-primary">Projetos Ativos para Patrocínio</h3>
+                <p class="text-gray-700 mb-6">Invista seu CRIPIVANT em projetos distritais para melhorar o
+                    status da cidade e obter reconhecimento meritocrático.</p>
+
+                <div id="projectList" class="space-y-4">
+                    <!-- Lista de projetos será renderizada aqui -->
+                </div>
+
+                <!-- Feedback de Ação -->
+                <div id="investmentFeedback"
+                    class="mt-6 p-4 rounded-lg text-white font-bold hidden transition-all duration-300"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé (Footer) -->
+    <footer class="mt-20 py-8 border-t border-gray-300 text-center text-gray-500">
+        <p>Doravante &copy; 2024. Criado para o projeto de Cidade Inteligente INF-11.</p>
+        <p class="text-sm mt-1">Valores: Excelência Meritocrática | Sustentabilidade Plena | Distribuição
+            Equitativa | Governança Responsável</p>
+    </footer>
+
+</main>

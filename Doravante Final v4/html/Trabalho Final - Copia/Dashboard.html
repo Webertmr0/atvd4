@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doravante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script scr="doravante.js"></script>
+
+
+
+</head>
+
+<body onload="initInvestmentSystem()">
+    <nav class="navbar">
+        <div class="navbar-container">
+
+            <!-- LADO ESQUERDO: LOGO + NOME DA CIDADE -->
+            <div class="navbar-left">
+                <img src="IMG/logo01.png" alt="Logo" class="logo">
+                <span class="city-name">Doravante</span>
+            </div>
+
+            <!-- CENTRO: LINKS -->
+            <div class="navbar-items">
+                <a href="index.html" class="nav-link">Início</a>
+                <a href="Dashboard.html" class="nav-link">Dashboard (KPIs)</a>
+                <a href="estrutura.html" class="nav-link">Estrutura (Distritos)</a>
+                <a href="mapa.html" class="nav-link">Mapa</a>
+                <a href="cripivant.html" class="nav-link">CRIPIVANT</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <link rel="stylesheet" href="style.css">
+</body>
+
+    </head>
+
+    <section id="dashboard" class="mb-16">
+        <h2 class="text-4xl font-extrabold text-center mb-10 text-red-600 border-b-2 border-gray-300 pb-2">
+            Setor 4: Dashboard de Gestão Meritocrática
+        </h2>
+
+        <!-- Cards de Indicadores Chave -->
+        <div class="grid md:grid-cols-3 gap-6 mb-10" id="kpi-cards">
+
+            <!-- KPI 1: Taxa de Geração de Energia (Energia) -->
+            <div class="bg-white p-6 rounded-xl shadow-xl border-4 shonen-border-primary text-center">
+                <p class="text-xl font-medium text-gray-500">Taxa de Geração de Energia</p>
+                <h3 id="kpi-energy" class="text-5xl font-extrabold mt-2 shonen-glow-primary">1.050</h3>
+                <p class="text-sm text-gray-600 mt-1">Acima de 1.0 é sustentável.</p>
+            </div>
+
+            <!-- KPI 2: Satisfação Cidadã (Social) -->
+            <div class="bg-white p-6 rounded-xl shadow-xl border-4 shonen-border-secondary text-center">
+                <p class="text-xl font-medium text-gray-500">Satisfação Cidadã Total</p>
+                <h3 id="kpi-satisfaction" class="text-5xl font-extrabold mt-2 shonen-glow-secondary">98.7%</h3>
+                <p class="text-sm text-gray-600 mt-1">Fator chave para status social.</p>
+            </div>
+
+            <!-- KPI 3: Equilíbrio Meritocrático (Justiça) -->
+            <div class="bg-white p-6 rounded-xl shadow-xl border-4 border-red-500/50 text-center">
+                <p class="text-xl font-medium text-gray-500">Equilíbrio de Investimento</p>
+                <h3 id="kpi-meritocracy" class="text-5xl font-extrabold mt-2 text-red-600">100.0%</h3>
+                <p class="text-sm text-gray-600 mt-1">Próximo de 100% indica justiça.</p>
+            </div>
+        </div>
+
+        <!-- Gráfico de Distribuição de Investimento -->
+        <div class="bg-white p-6 rounded-xl shadow-2xl border-2 shonen-border-secondary">
+            <h3 class="text-2xl font-black mb-4 shonen-glow-secondary">Distribuição de Investimento (CRIPTIVANT)</h3>
+
+            <div class="flex h-64 items-end space-x-2 border-b border-gray-300 pt-4" id="investment-chart-container">
+                <!-- Barras do gráfico serão inseridas aqui pelo JavaScript -->
+            </div>
+
+            <!-- Legenda do Gráfico -->
+            <div class="flex justify-around mt-4 text-xs font-semibold">
+                <span class="text-gray-700">Energia</span>
+                <span class="text-gray-700">Finanças</span>
+                <span class="text-gray-700">Justiça</span>
+                <span class="text-gray-700">Infra</span>
+                <span class="text-gray-700">Social</span>
+            </div>
+        </div>
